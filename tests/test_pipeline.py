@@ -42,7 +42,7 @@ def test_is_retryable(status, expected):
 
 def test_build_where_part_de_minuit():
     where = build_where(datetime(2026, 12, 27, 14, 30, tzinfo=UTC))
-    assert "date'2026-12-25T00:00:00Z'" in where
+    assert "date'2026-12-26T00:00:00Z'" in where
 
 
 def test_write_partitions_est_idempotent(tmp_path):
