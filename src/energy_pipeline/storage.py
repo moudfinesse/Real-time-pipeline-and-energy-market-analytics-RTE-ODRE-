@@ -15,8 +15,7 @@ def write_partitions(records: list[dict[str, Any]], root: Path) -> list[Path]:
         return []
 
     df = pd.DataFrame(records)
-    text_columns = df.select_dtypes(include="object").columns
-    df = df.astype({column: "string" for column in text_columns})
+    df = df.astype("string")
     days = pd.to_datetime(df["date_heure"], utc=True).dt.date
 
     paths: list[Path] = []

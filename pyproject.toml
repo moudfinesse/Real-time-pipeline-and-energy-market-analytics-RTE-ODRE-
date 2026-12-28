@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "energy-pipeline"
 version = "0.1.0"
 requires-python = ">=3.11"
-dependencies = ["requests", "pandas", "pyarrow", "tenacity"]
+dependencies = ["requests", "pandas", "pyarrow", "tenacity", "google-cloud-storage", "google-cloud-bigquery"]
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff"]
