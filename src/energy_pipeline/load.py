@@ -2,9 +2,8 @@
 
 import logging
 from pathlib import Path
-from google.cloud import storage
-from google.cloud import bigquery
-#from google.cloud import bigquery, storage
+
+from google.cloud import bigquery, storage
 
 PROJECT_ID = "real-time-pipeline-and-energy"
 BUCKET = f"{PROJECT_ID}-raw"

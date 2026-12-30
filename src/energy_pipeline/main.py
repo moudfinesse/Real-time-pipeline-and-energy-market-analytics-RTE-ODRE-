@@ -11,7 +11,7 @@ DATASET = "eco2mix-regional-tr"
 OUTPUT_DIR = Path("data/raw/eco2mix")
 
 
-def build_where(now: datetime, days_back: int = 1) -> str:
+def build_where(now: datetime, days_back: int = 2) -> str:
     """Part de minuit pour que chaque partition réécrite soit complète."""
     start = (now - timedelta(days=days_back)).replace(hour=0, minute=0, second=0, microsecond=0)
     fmt = "%Y-%m-%dT%H:%M:%SZ"
