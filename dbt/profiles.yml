@@ -1,0 +1,10 @@
+energy:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: real-time-pipeline-and-energy
+      dataset: energy_dbt
+      location: EU
+      threads: 4

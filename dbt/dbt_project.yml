@@ -1,0 +1,7 @@
+name: energy
+version: "1.0"
+profile: energy
+models:
+  energy:
+    staging:
+      +materialized: view

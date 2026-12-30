@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: energy_raw
+    tables:
+      - name: eco2mix_regional
+
+models:
+  - name: stg_eco2mix
+    columns:
+      - name: code_region
+        data_tests: [not_null]
+      - name: mesure_at
+        data_tests: [not_null]
